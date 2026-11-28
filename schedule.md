@@ -41,7 +41,7 @@ Below, past dates are what we covered. Future dates are planned and may shift a 
 | **No class** --- Thanksgiving Break | | Wed, Nov 25 and Fri, Nov 27 |
 | [Vision and Materials Characterization](slides/materials-characterization/materials-characterization.html), continued | 1 | Mon, Nov 30 |
 | Virtual cell models *(may be dropped)* | 1 | Wed, Dec 2 |
-| [Project presentations](project.html#presentation) | 2--3 | Wed, Dec 2 or Fri, Dec 4 -- Mon, Dec 7 (last day of instruction) |
+| [Project presentations](project.html#presentation) | 2, plus one talk Dec 2 | Wed, Dec 2 (one talk, start of class); Fri, Dec 4 and Mon, Dec 7 (last day of instruction) |
 
 **Mon, Nov 2 and Wed, Nov 4 are Zoom only, for everyone.** The instructor is at the INFORMS Annual
 Meeting in San Francisco. Same time, [same Zoom link](syllabus.html#zoom), no in-person meeting.
