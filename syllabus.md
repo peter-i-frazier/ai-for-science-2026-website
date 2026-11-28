@@ -89,7 +89,7 @@ expect it to be more substantial.
 | Deliverable | What it is | When |
 |---|---|---|
 | **Proposal** | Between half and one page: the problem, the data or simulator, what you will have to show, who you are working with | Fri, Nov 6 |
-| **Presentation** | In class, to the whole group. 10 minutes each; everyone presents, including teams | Fri, Dec 4 and Mon, Dec 7 |
+| **Presentation** | In class, to the whole group. 10 minutes each; everyone presents, including teams | Wed, Dec 2, Fri, Dec 4 and Mon, Dec 7 |
 | **Report** | Written, workshop-paper length --- roughly 6--8 pages plus references | Fri, Dec 18, 2:00pm (set by the registrar) |
 
 **Full instructions for each deliverable are on the [project page](project.html).**

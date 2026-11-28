@@ -7,7 +7,7 @@ The project is required for students taking the course for 3 credits, as describ
 | What | When |
 |---|---|
 | [Proposal](#proposal) | Fri, Nov 6 |
-| [Presentation](#presentation) | Fri, Dec 4 and Mon, Dec 7 |
+| [Presentation](#presentation) | Wed, Dec 2, Fri, Dec 4 and Mon, Dec 7 |
 | [Comments on classmates' presentations](#comments) | During the presentations |
 | [Report](#report) | Fri, Dec 18, 2:00pm |
 
@@ -35,7 +35,7 @@ Half a page to one page, as a PDF on Gradescope. One per team, with both names. 
 
 Peter will read every proposal and reply within 3 days, usually about scope. You can change direction afterward. If you're not sure whether an idea is too big, send it anyway.
 
-## <a name="presentation"></a>Presentation --- Fri, Dec 4 and Mon, Dec 7
+## <a name="presentation"></a>Presentation --- Wed, Dec 2, Fri, Dec 4 and Mon, Dec 7
 
 Each project will give an oral presentation with slides in class.
 
@@ -43,7 +43,7 @@ Everyone presents. If you're on a team, each of you speaks for part of the slot.
 
 Plan on giving a 10 minute presentation.
 
-Presentations are on Fri, Dec 4 and Mon, Dec 7. Mon, Dec 7 has five talks, so that day please be here at 8:55am, 10 minutes early. The schedule is on Ed. If you're giving a presentation and aren't on it, email me.
+Presentations are on Wed, Dec 2 (one talk, at the start of class), Fri, Dec 4 and Mon, Dec 7. The schedule is on Ed. If you're giving a presentation and aren't on it, email me.
 
 Send me your slides as a PDF by 9pm the night before your slot.
 
