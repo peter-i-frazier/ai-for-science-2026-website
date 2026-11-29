@@ -49,7 +49,7 @@ Send me your slides as a PDF by 9pm the night before your slot.
 
 ## <a name="comments"></a>Comments on classmates' presentations
 
-When you're in the audience, fill out a Google Form for each talk. The form will ask for three things: 
+When you're in the audience, fill out [this Google Form](https://docs.google.com/forms/d/e/1FAIpQLScs_VbfXV3hHZSEgeSXDgeXx-CM6OOBNHI9qxLm9okaypEuaw/viewform) for each talk. It asks for:
 - a quick summary of what the project is about (bullets and phrases are fine)
 - something you liked about the talk or project
 - a suggestion to make the talk or project better
