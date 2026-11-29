@@ -8,6 +8,7 @@ The project is required for students taking the course for 3 credits, as describ
 |---|---|
 | [Proposal](#proposal) | Fri, Nov 6 |
 | [Presentation](#presentation) | Wed, Dec 2, Fri, Dec 4 and Mon, Dec 7 |
+| [Slides](#presentation), as a PDF on Gradescope | 9pm the night before your talk |
 | [Comments on classmates' presentations](#comments) | During the presentations |
 | [Report](#report) | Fri, Dec 18, 2:00pm |
 
@@ -45,7 +46,7 @@ Plan on giving a 10 minute presentation.
 
 Presentations are on Wed, Dec 2 (one talk, at the start of class), Fri, Dec 4 and Mon, Dec 7. The schedule is on Ed. If you're giving a presentation and aren't on it, email me.
 
-Send me your slides as a PDF by 9pm the night before your slot.
+Upload your slides as a PDF to the [Project Slides](https://www.gradescope.com/courses/1365542/assignments/9125191) assignment on Gradescope by 9pm the night before your slot. If you're on a team, upload one PDF and add your teammate to the submission.
 
 ## <a name="comments"></a>Comments on classmates' presentations
 
@@ -59,4 +60,4 @@ The comments aren't graded. They're there to help the authors before the report 
 
 ## <a name="report"></a>Report --- Fri, Dec 18, 2:00pm
 
-The registrar sets the due date for final projects. Ours is Fri, Dec 18 at 2:00pm, during the final exam period. Write it like a workshop paper: 6--8 pages of content plus as much additional space as you'd like for references. You may also have optional supplementary information that is as long as you'd like but it should be possible to understand and evaluate the report based on what is in the main content. Upload the report as a PDF on Gradescope.  Upload one report per team, when working in pairs.
+The registrar sets the due date for final projects. Ours is Fri, Dec 18 at 2:00pm, during the final exam period. Write it like a workshop paper: 6--8 pages of content plus as much additional space as you'd like for references. You may also have optional supplementary information that is as long as you'd like but it should be possible to understand and evaluate the report based on what is in the main content. Upload the report as a PDF to the [Project Report](https://www.gradescope.com/courses/1365542/assignments/9125189) assignment on Gradescope.  Upload one report per team, when working in pairs, and add your teammate to the submission.
