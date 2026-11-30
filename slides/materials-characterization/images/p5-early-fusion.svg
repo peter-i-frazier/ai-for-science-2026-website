@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 440" width="1040" height="440" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<text x="0" y="28" font-size="28" fill="#B31B1B" font-weight="bold">Late fusion<tspan fill="#333" font-weight="normal">  LLaVA, Qwen3-VL</tspan></text>
+<rect x="0" y="52.0" width="92" height="84" rx="6" fill="#d9d9d9" stroke="#333" stroke-width="2"/>
+<ellipse cx="26" cy="78.0" rx="15" ry="11" fill="#9a9a9a"/>
+<ellipse cx="68" cy="72.0" rx="11" ry="14" fill="#9a9a9a"/>
+<ellipse cx="48" cy="110.0" rx="17" ry="11" fill="#9a9a9a"/>
+<line x1="96" y1="94.0" x2="122" y2="94.0" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+<rect x="128" y="44" width="236" height="100" rx="8" fill="#fff" stroke="#333" stroke-width="2.5"/>
+<text x="246.0" y="72.8" text-anchor="middle" font-size="28" fill="#333" font-weight="bold">Image encoder</text>
+<text x="246.0" y="103.1" text-anchor="middle" font-size="26" fill="#333">pretrained</text>
+<text x="246.0" y="134.1" text-anchor="middle" font-size="26" fill="#333">separately</text>
+<line x1="368" y1="94.0" x2="394" y2="94.0" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+<rect x="400" y="44" width="180" height="100" rx="8" fill="#fff" stroke="#333" stroke-width="2.5"/>
+<text x="490.0" y="88.3" text-anchor="middle" font-size="28" fill="#333" font-weight="bold">Projector</text>
+<text x="490.0" y="118.6" text-anchor="middle" font-size="26" fill="#333">small, new</text>
+<line x1="584" y1="94.0" x2="610" y2="94.0" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+<rect x="616" y="44" width="250" height="164" rx="8" fill="#B31B1B" stroke="#B31B1B" stroke-width="2.5"/>
+<text x="741.0" y="104.8" text-anchor="middle" font-size="28" fill="#fff" font-weight="bold">Language model</text>
+<text x="741.0" y="135.1" text-anchor="middle" font-size="26" fill="#fff">pretrained</text>
+<text x="741.0" y="166.1" text-anchor="middle" font-size="26" fill="#fff">on text</text>
+<rect x="0" y="156" width="360" height="52" rx="6" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="180.0" y="191.1" text-anchor="middle" font-size="26" fill="#333">“Which phase is bright?”</text>
+<line x1="364" y1="182.0" x2="610" y2="182.0" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+<line x1="870" y1="94.0" x2="894" y2="94.0" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+<rect x="900" y="66.0" width="116" height="56" rx="6" fill="#fff" stroke="#B31B1B" stroke-width="3"/>
+<text x="958.0" y="103.8" text-anchor="middle" font-size="28" fill="#B31B1B" font-weight="bold">text</text>
+<text x="0" y="254" font-size="28" fill="#B31B1B" font-weight="bold">Early fusion<tspan fill="#333" font-weight="normal">  Chameleon, Fuyu-8B</tspan></text>
+<rect x="0" y="278.0" width="92" height="84" rx="6" fill="#d9d9d9" stroke="#333" stroke-width="2"/>
+<ellipse cx="26" cy="304.0" rx="15" ry="11" fill="#9a9a9a"/>
+<ellipse cx="68" cy="298.0" rx="11" ry="14" fill="#9a9a9a"/>
+<ellipse cx="48" cy="336.0" rx="17" ry="11" fill="#9a9a9a"/>
+<line x1="96" y1="320.0" x2="122" y2="320.0" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+<rect x="128" y="270" width="236" height="100" rx="8" fill="#f4f4f4" stroke="#666" stroke-width="2.5" stroke-dasharray="9 6"/>
+<text x="246.0" y="298.8" text-anchor="middle" font-size="28" fill="#333" font-weight="bold">Image patches</text>
+<text x="246.0" y="329.1" text-anchor="middle" font-size="26" fill="#333">or codes from an</text>
+<text x="246.0" y="360.1" text-anchor="middle" font-size="26" fill="#333">image tokenizer</text>
+<line x1="368" y1="320.0" x2="394" y2="320.0" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+<rect x="400" y="270" width="466" height="164" rx="8" fill="#B31B1B" stroke="#B31B1B" stroke-width="2.5"/>
+<text x="633.0" y="330.8" text-anchor="middle" font-size="28" fill="#fff" font-weight="bold">One transformer</text>
+<text x="633.0" y="361.1" text-anchor="middle" font-size="26" fill="#fff">trained on images</text>
+<text x="633.0" y="392.1" text-anchor="middle" font-size="26" fill="#fff">and text together</text>
+<rect x="0" y="382" width="360" height="52" rx="6" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="180.0" y="417.1" text-anchor="middle" font-size="26" fill="#333">“Which phase is bright?”</text>
+<line x1="364" y1="408.0" x2="394" y2="408.0" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+<line x1="870" y1="320.0" x2="894" y2="320.0" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+<rect x="900" y="292.0" width="116" height="56" rx="6" fill="#fff" stroke="#B31B1B" stroke-width="3"/>
+<text x="958.0" y="329.8" text-anchor="middle" font-size="28" fill="#B31B1B" font-weight="bold">text</text>
+<text x="958.0" y="382.0" text-anchor="middle" font-size="26" fill="#333">Chameleon:</text>
+<text x="958.0" y="412.0" text-anchor="middle" font-size="26" fill="#333">also images</text>
+</svg>

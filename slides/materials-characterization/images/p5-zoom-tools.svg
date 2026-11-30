@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 634" width="900" height="634" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<line x1="814.2" y1="332" x2="814.2" y2="628" stroke="#333" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="467.9" y1="332" x2="467.9" y2="628" stroke="#333" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="0" y="26" text-anchor="start" font-size="26" fill="#1F6FB2" font-weight="bold">(a) LLM never sees the image</text>
+<text x="0" y="57" text-anchor="start" font-size="24" fill="#555">VisProg, ViperGPT (slides 48-50)</text>
+<rect x="0" y="80" width="150" height="104" rx="4" fill="#dfe8ef" stroke="#555" stroke-width="2"/>
+<rect x="1" y="144" width="148" height="39" fill="#c9d3c0"/>
+<rect x="18" y="94" width="34" height="30" fill="#f4f7fa" stroke="#555" stroke-width="1.5"/>
+<rect x="70" y="132" width="62" height="7" fill="#8a6a4a"/>
+<rect x="75" y="139" width="5" height="30" fill="#8a6a4a"/>
+<rect x="122" y="139" width="5" height="30" fill="#8a6a4a"/>
+<rect x="100" y="124" width="6" height="8" fill="#3c9a4a"/>
+<line x1="152" y1="130" x2="202" y2="130" stroke="#555" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="206" y="80" width="234" height="84" rx="8" fill="#fff" stroke="#1F6FB2" stroke-width="2.5"/>
+<text x="323" y="113" text-anchor="middle" font-size="24" fill="#333">vision tools</text>
+<text x="323" y="145" text-anchor="middle" font-size="24" fill="#555">detector, VLM Q&amp;A</text>
+<rect x="206" y="220" width="234" height="52" rx="8" fill="#1F6FB2" stroke="#1F6FB2" stroke-width="2.5"/>
+<text x="323" y="254" text-anchor="middle" font-size="24" fill="#fff" font-weight="bold">LLM, text only</text>
+<line x1="262" y1="218" x2="262" y2="168" stroke="#555" stroke-width="3" marker-end="url(#ah)"/>
+<text x="252" y="202" text-anchor="end" font-size="24" fill="#555">calls</text>
+<line x1="384" y1="166" x2="384" y2="216" stroke="#555" stroke-width="3" marker-end="url(#ah)"/>
+<text x="397" y="202" text-anchor="start" font-size="24" fill="#555">text</text>
+<text x="478" y="26" text-anchor="start" font-size="26" fill="#B31B1B" font-weight="bold">(b) VLM looks, then zooms in</text>
+<text x="478" y="57" text-anchor="start" font-size="24" fill="#555">“thinking with images”</text>
+<rect x="478" y="80" width="150" height="104" rx="4" fill="#dfe8ef" stroke="#555" stroke-width="2"/>
+<rect x="479" y="144" width="148" height="39" fill="#c9d3c0"/>
+<rect x="496" y="94" width="34" height="30" fill="#f4f7fa" stroke="#555" stroke-width="1.5"/>
+<rect x="548" y="132" width="62" height="7" fill="#8a6a4a"/>
+<rect x="553" y="139" width="5" height="30" fill="#8a6a4a"/>
+<rect x="600" y="139" width="5" height="30" fill="#8a6a4a"/>
+<rect x="578" y="124" width="6" height="8" fill="#3c9a4a"/>
+<rect x="568" y="116" width="26" height="24" rx="2" fill="none" stroke="#B31B1B" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="596" y1="120" x2="689" y2="120" stroke="#555" stroke-width="3" marker-end="url(#ah)"/>
+<text x="661" y="108" text-anchor="middle" font-size="24" fill="#555">crop</text>
+<rect x="693" y="72" width="112" height="112" rx="4" fill="#dfe8ef" stroke="#B31B1B" stroke-width="3"/>
+<rect x="695" y="150" width="108" height="16" fill="#8a6a4a"/>
+<path d="M729,94 L735,150 L763,150 L769,94 z" fill="#ffffff" stroke="#555" stroke-width="2"/>
+<path d="M731.5,116 L735,150 L763,150 L766.5,116 z" fill="#3c9a4a"/>
+<rect x="508" y="220" width="362" height="52" rx="8" fill="#B31B1B" stroke="#B31B1B" stroke-width="2.5"/>
+<text x="689" y="254" text-anchor="middle" font-size="24" fill="#fff" font-weight="bold">VLM sees both, answers</text>
+<line x1="553" y1="186" x2="553" y2="216" stroke="#555" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="749" y1="186" x2="749" y2="216" stroke="#555" stroke-width="3" marker-end="url(#ah)"/>
+<text x="0" y="312" text-anchor="start" font-size="26" fill="#333" font-weight="bold">V*Bench: % of questions right</text>
+<text x="0" y="350" text-anchor="start" font-size="24" fill="#555" font-weight="bold">2023 systems (V* paper)</text>
+<text x="260" y="376" text-anchor="end" font-size="24" fill="#333">Visual ChatGPT (a)</text>
+<path d="M270,357 h203.3 a4,4 0 0 1 4,4 v15 a4,4 0 0 1 -4,4 h-203.3 z" fill="#1F6FB2"/>
+<text x="485.29499999999996" y="376" text-anchor="start" font-size="24" fill="#333" stroke="#fff8e1" stroke-width="6" paint-order="stroke">37.7</text>
+<text x="260" y="407" text-anchor="end" font-size="24" fill="#333">MM-REACT (a)</text>
+<path d="M270,388 h223.5 a4,4 0 0 1 4,4 v15 a4,4 0 0 1 -4,4 h-223.5 z" fill="#1F6FB2"/>
+<text x="505.48" y="407" text-anchor="start" font-size="24" fill="#333" stroke="#fff8e1" stroke-width="6" paint-order="stroke">41.4</text>
+<text x="260" y="438" text-anchor="end" font-size="24" fill="#333">VisProg (a)</text>
+<path d="M270,419 h223.5 a4,4 0 0 1 4,4 v15 a4,4 0 0 1 -4,4 h-223.5 z" fill="#1F6FB2"/>
+<text x="505.48" y="438" text-anchor="start" font-size="24" fill="#333" stroke="#fff8e1" stroke-width="6" paint-order="stroke">41.4</text>
+<text x="260" y="469" text-anchor="end" font-size="24" fill="#333">GPT-4V</text>
+<path d="M270,450 h298.3 a4,4 0 0 1 4,4 v15 a4,4 0 0 1 -4,4 h-298.3 z" fill="#A8A8A8"/>
+<text x="580.335" y="469" text-anchor="start" font-size="24" fill="#333" stroke="#fff8e1" stroke-width="6" paint-order="stroke">55.0</text>
+<text x="260" y="500" text-anchor="end" font-size="24" fill="#333">SEAL, 7B (b)</text>
+<path d="M270,481 h410.6 a4,4 0 0 1 4,4 v15 a4,4 0 0 1 -4,4 h-410.6 z" fill="#B31B1B"/>
+<text x="692.645" y="500" text-anchor="start" font-size="24" fill="#333" stroke="#fff8e1" stroke-width="6" paint-order="stroke">75.4</text>
+<text x="0" y="536" text-anchor="start" font-size="24" fill="#555" font-weight="bold">GPT-4o, 2024 (Visual Sketchpad)</text>
+<text x="260" y="562" text-anchor="end" font-size="24" fill="#333">inside VisProg (a)</text>
+<path d="M270,543 h174.2 a4,4 0 0 1 4,4 v15 a4,4 0 0 1 -4,4 h-174.2 z" fill="#1F6FB2"/>
+<text x="456.2" y="562" text-anchor="start" font-size="24" fill="#333" stroke="#fff8e1" stroke-width="6" paint-order="stroke">32.4</text>
+<text x="260" y="593" text-anchor="end" font-size="24" fill="#333">alone</text>
+<path d="M270,574 h359.0 a4,4 0 0 1 4,4 v15 a4,4 0 0 1 -4,4 h-359.0 z" fill="#A8A8A8"/>
+<text x="641.0" y="593" text-anchor="start" font-size="24" fill="#333" stroke="#fff8e1" stroke-width="6" paint-order="stroke">66.0</text>
+<text x="260" y="624" text-anchor="end" font-size="24" fill="#333">with zoom tools (b)</text>
+<path d="M270,605 h437.6 a4,4 0 0 1 4,4 v15 a4,4 0 0 1 -4,4 h-437.6 z" fill="#B31B1B"/>
+<text x="719.65" y="624" text-anchor="start" font-size="24" fill="#333" stroke="#fff8e1" stroke-width="6" paint-order="stroke">80.3</text>
+<text x="475.945" y="350" text-anchor="start" font-size="24" fill="#555">guessing 36</text>
+<text x="806.225" y="350" text-anchor="end" font-size="24" fill="#555">human 99</text>
+</svg>

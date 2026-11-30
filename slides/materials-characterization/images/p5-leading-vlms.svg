@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 588" width="900" height="588" font-family="Helvetica, Arial, sans-serif">
+<text x="0" y="26" text-anchor="start" font-size="24" fill="#333" font-weight="bold">MMMU-Pro: % of 1,730 exam questions right</text>
+<text x="0" y="54" text-anchor="start" font-size="23" fill="#555">Vals AI, updated 1 Sep 2026; 4 choices each</text>
+<text x="0" y="92" text-anchor="start" font-size="23" fill="#555" font-weight="bold">Closed, 2026</text>
+<text x="350" y="117" text-anchor="end" font-size="23" fill="#333">Claude Fable 5.1</text>
+<path d="M360,99 h394.8 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-394.8 z" fill="#B31B1B"/>
+<text x="766.816" y="117" text-anchor="start" font-size="23" fill="#333">90.6</text>
+<text x="350" y="148" text-anchor="end" font-size="23" fill="#333">Gemini 3.8 Flash</text>
+<path d="M360,130 h388.0 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-388.0 z" fill="#B31B1B"/>
+<text x="759.952" y="148" text-anchor="start" font-size="23" fill="#333">89.1</text>
+<text x="350" y="179" text-anchor="end" font-size="23" fill="#333">GPT-5.6 Sol</text>
+<path d="M360,161 h386.9 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-386.9 z" fill="#B31B1B"/>
+<text x="758.896" y="179" text-anchor="start" font-size="23" fill="#333">88.8</text>
+<text x="0" y="214" text-anchor="start" font-size="23" fill="#555" font-weight="bold">Open-weight, 2026 (parameters)</text>
+<text x="350" y="239" text-anchor="end" font-size="23" fill="#333">Kimi K3 (2.8 trillion)</text>
+<path d="M360,221 h383.9 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-383.9 z" fill="#1F6FB2"/>
+<text x="755.86" y="239" text-anchor="start" font-size="23" fill="#333">88.2</text>
+<text x="350" y="270" text-anchor="end" font-size="23" fill="#333">GLM-5.3-Flash (321 billion)</text>
+<path d="M360,252 h374.4 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-374.4 z" fill="#1F6FB2"/>
+<text x="746.444" y="270" text-anchor="start" font-size="23" fill="#333">86.0</text>
+<text x="350" y="301" text-anchor="end" font-size="23" fill="#333">Qwen3.8-27B (28 billion)</text>
+<path d="M360,283 h365.3 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-365.3 z" fill="#1F6FB2"/>
+<text x="737.292" y="301" text-anchor="start" font-size="23" fill="#333">83.9</text>
+<text x="0" y="336" text-anchor="start" font-size="23" fill="#555" font-weight="bold">2024 models</text>
+<text x="350" y="361" text-anchor="end" font-size="23" fill="#333">Claude 3.5 Sonnet</text>
+<path d="M360,343 h298.7 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-298.7 z" fill="#A8A8A8"/>
+<text x="670.72" y="361" text-anchor="start" font-size="23" fill="#333">68.8</text>
+<text x="350" y="392" text-anchor="end" font-size="23" fill="#333">Llama 3.2 Vision 90B (open)</text>
+<path d="M360,374 h207.5 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-207.5 z" fill="#A8A8A8"/>
+<text x="579.464" y="392" text-anchor="start" font-size="23" fill="#333">48.1</text>
+<line x1="470.0" y1="74" x2="470.0" y2="399" stroke="#333" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="478.0" y="91" text-anchor="start" font-size="23" fill="#555">guessing: 25%</text>
+<text x="0" y="447" text-anchor="start" font-size="24" fill="#333" font-weight="bold">VIALS-AA: % of 161 life-science image tasks</text>
+<text x="0" y="475" text-anchor="start" font-size="23" fill="#555">blots, micrographs, flow plots; Artificial Analysis; top 3 of 23</text>
+<text x="350" y="509" text-anchor="end" font-size="23" fill="#333">Claude Fable 5.2</text>
+<path d="M360,491 h290.8 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-290.8 z" fill="#B31B1B"/>
+<text x="662.8" y="509" text-anchor="start" font-size="23" fill="#333">67</text>
+<text x="350" y="540" text-anchor="end" font-size="23" fill="#333">GPT-6.2 Astra</text>
+<path d="M360,522 h286.4 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-286.4 z" fill="#B31B1B"/>
+<text x="658.4" y="540" text-anchor="start" font-size="23" fill="#333">66</text>
+<text x="350" y="571" text-anchor="end" font-size="23" fill="#333">Gemini 4 Carbon</text>
+<path d="M360,553 h277.6 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-277.6 z" fill="#B31B1B"/>
+<text x="649.6" y="571" text-anchor="start" font-size="23" fill="#333">64</text>
+</svg>
