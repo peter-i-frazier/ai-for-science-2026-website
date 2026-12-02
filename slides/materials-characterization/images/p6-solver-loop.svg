@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 392" width="560" height="392" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker><marker id="as" markerWidth="10" markerHeight="10" refX="2" refY="5" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#555"/></marker><marker id="r" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B31B1B"/></marker></defs>
+<rect x="40" y="10" width="150" height="84" rx="8" fill="#fff" stroke="#333" stroke-width="2.5"/>
+<text x="115" y="48" text-anchor="middle" font-size="28" fill="#333" font-weight="bold"><tspan dy="0">x</tspan><tspan dy="7" font-size="22">n</tspan><tspan dy="-7"></tspan></text>
+<text x="115" y="80" text-anchor="middle" font-size="20" fill="#333"><tspan dy="0">current guess</tspan></text>
+<line x1="194" y1="52" x2="384" y2="52" stroke="#555" stroke-width="2.6" marker-end="url(#a)"/>
+<circle cx="214" cy="30" r="13" fill="#333"/><text x="214" y="36" text-anchor="middle" font-size="17" font-weight="bold" fill="#fff">1</text>
+<text x="306" y="37" text-anchor="middle" font-size="20" fill="#333"><tspan dy="0">simulate with A</tspan></text>
+<rect x="390" y="10" width="160" height="84" rx="8" fill="#e9eef2" stroke="#333" stroke-width="2.5"/>
+<text x="470" y="48" text-anchor="middle" font-size="26" fill="#333" font-weight="bold"><tspan dy="0">A(</tspan><tspan dy="0">x</tspan><tspan dy="7" font-size="21">n</tspan><tspan dy="-7">)</tspan></text>
+<text x="470" y="80" text-anchor="middle" font-size="20" fill="#333"><tspan dy="0">simulated</tspan></text>
+<line x1="470" y1="96" x2="470" y2="182" stroke="#555" stroke-width="2.6" stroke-dasharray="8 5" marker-start="url(#as)" marker-end="url(#a)"/>
+<circle cx="350" cy="139" r="13" fill="#333"/><text x="350" y="145" text-anchor="middle" font-size="17" font-weight="bold" fill="#fff">2</text>
+<text x="452" y="132" text-anchor="end" font-size="20" fill="#333"><tspan dy="0">compare:</tspan></text>
+<text x="452" y="158" text-anchor="end" font-size="20" fill="#333"><tspan dy="0">y − A(</tspan><tspan dy="0">x</tspan><tspan dy="7" font-size="16">n</tspan><tspan dy="-7">)</tspan></text>
+<rect x="390" y="186" width="160" height="84" rx="8" fill="#fff" stroke="#333" stroke-width="2.5"/>
+<text x="470" y="224" text-anchor="middle" font-size="28" fill="#333" font-weight="bold"><tspan dy="0">y</tspan></text>
+<text x="470" y="256" text-anchor="middle" font-size="20" fill="#333"><tspan dy="0">measured</tspan></text>
+<line x1="386" y1="228" x2="196" y2="228" stroke="#555" stroke-width="2.6" marker-end="url(#a)"/>
+<circle cx="214" cy="205" r="13" fill="#333"/><text x="214" y="211" text-anchor="middle" font-size="17" font-weight="bold" fill="#fff">3</text>
+<text x="300" y="212" text-anchor="middle" font-size="20" fill="#333"><tspan dy="0">push back</tspan></text>
+<text x="296" y="254" text-anchor="middle" font-size="20" fill="#333"><tspan dy="0">with A</tspan><tspan dy="-10" font-size="16">T</tspan><tspan dy="10"></tspan></text>
+<rect x="40" y="186" width="150" height="84" rx="8" fill="#e9eef2" stroke="#333" stroke-width="2.5"/>
+<text x="115" y="222" text-anchor="middle" font-size="22" fill="#333" font-weight="bold"><tspan dy="0">correction</tspan></text>
+<text x="115" y="254" text-anchor="middle" font-size="20" fill="#333"><tspan dy="0">an image</tspan></text>
+<line x1="115" y1="272" x2="115" y2="306" stroke="#B31B1B" stroke-width="2.6" marker-end="url(#r)"/>
+<rect x="10" y="310" width="540" height="72" rx="8" fill="#fff" stroke="#B31B1B" stroke-width="2.5"/>
+<circle cx="36" cy="346" r="13" fill="#B31B1B"/><text x="36" y="352" text-anchor="middle" font-size="17" font-weight="bold" fill="#fff">4</text>
+<text x="292" y="338" text-anchor="middle" font-size="20" fill="#B31B1B" font-weight="bold"><tspan dy="0">x</tspan><tspan dy="7" font-size="16">n+1</tspan><tspan dy="-7"> = x</tspan><tspan dy="7" font-size="16">n</tspan><tspan dy="-7"> + step × correction,</tspan></text>
+<text x="292" y="366" text-anchor="middle" font-size="20" fill="#B31B1B" font-weight="bold"><tspan dy="0">then a small step that lowers the penalty R</tspan></text>
+<path d="M 10 346 L 0 346 L 0 52 L 36 52" fill="none" stroke="#B31B1B" stroke-width="2.6" marker-end="url(#r)"/>
+<text x="14" y="200" font-size="17" fill="#B31B1B" font-weight="bold" transform="rotate(-90 14 200)" text-anchor="middle">repeat</text>
+</svg>
