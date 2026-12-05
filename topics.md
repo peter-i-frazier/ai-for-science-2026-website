@@ -117,7 +117,7 @@ Session 5 is this topic's celebrated-result-versus-critique pairing.
 
 ## 5. Virtual cell models
 
-**Planned:** Wed Dec 2, or dropped.
+**Not taught this term** --- dropped for time; Wed Dec 2 went to inverse problems.
 
 Foundation models trained on single-cell transcriptomics, aiming at a model that predicts how a
 cell responds to a perturbation it has never seen. Same recipe as protein language models — mask,
@@ -175,7 +175,7 @@ pretrain at scale, fine-tune — applied to a much noisier measurement.
 
 ## 10. Computer vision and inverse problems in characterization
 
-**Taught:** Wed Nov 18 -- Mon Nov 23, continuing Mon Nov 30.
+**Taught:** Wed Nov 18 -- Mon Nov 23, continuing Mon Nov 30 -- Wed Dec 2 (inverse problems).
 
 <!-- units/09.md leaves open whether this is taught on CNNs or vision
      transformers. The papers are unaffected either way, but if it moves to
